@@ -3,7 +3,7 @@ FROM node:22-alpine AS build
 WORKDIR /app
 
 # Install Bun via npm (plus fiable que le pipe curl | bash)
-RUN npm install -g bun
+RUN npm install -g bun@1.3.14
 
 # Cache layer : dépendances seules
 COPY package.json bun.lock ./
